@@ -1,0 +1,38 @@
+PAKISTAN DISASTER RISK REDUCTION FRAMEWORK
+
+PRIORITY CITIES AND RISK PROFILES:
+- Peshawar: High flood and earthquake risk, population 2.1M
+- Karachi: Cyclone, urban flooding, heat wave risk, population 16M
+- Lahore: Moderate flood risk, population 13M
+- Quetta: High earthquake risk, population 1.2M
+- Gilgit: Extreme earthquake and landslide risk, population 290K
+- Muzaffarabad: High earthquake and flood risk, population 650K
+
+HOSPITAL CAPACITY GUIDELINES:
+- Level 1 Trauma: Handle 50 critical cases/day
+- Level 2 District Hospital: Handle 200 patients/day
+- Field Hospital: Setup within 4 hours, handles 100 patients/day
+- Overflow protocol: Transfer to nearest functional facility
+- Blood bank activation: Contact PRCS (Pakistan Red Crescent Society)
+
+ROUTE OPTIMIZATION PRINCIPLES:
+- Primary routes: Major highways (N-5, N-25, N-55, M-1, M-2)
+- Secondary routes: Provincial roads as fallback
+- Aerial routes: Use when ground routes blocked >50%
+- River crossings: Use pontoon bridges if permanent bridges damaged
+- Minimum 2 alternate routes must be identified per zone
+
+SUPPLY CHAIN MANAGEMENT:
+- Pre-positioned stockpiles: 72-hour emergency supply minimum
+- Helicopter landing zones: Mark and clear in each relief camp
+- Fuel reserves: 500L minimum per district warehouse
+- Cold chain: Maintain for medicines below 8°C
+- Distribution centers: Establish within 5km of affected population
+
+INTER-AGENCY COORDINATION:
+- Pakistan Army: Heavy equipment, helicopters, manpower
+- FWO (Frontier Works Organization): Road clearing and bridging
+- PRCS (Red Crescent): Medical aid and relief goods
+- WFP (UN): Food assistance coordination
+- UNICEF: Water sanitation and hygiene (WASH)
+- WHO: Medical coordination and disease outbreak prevention
