@@ -1,4 +1,4 @@
-
+---
 title: Disaster MAS
 emoji: 🚨
 colorFrom: blue
@@ -8,7 +8,7 @@ sdk_version: 4.44.1
 python_version: 3.11
 app_file: app.py
 pinned: false
-
+---
 # 🇵🇰  🚨
  Multi-Agent Disaster Response System — Pakistan
 
