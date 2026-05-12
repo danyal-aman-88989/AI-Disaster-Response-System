@@ -1,13 +1,11 @@
-crewai==0.80.0
-langchain==0.3.14
-langchain-community==0.3.14
-langchain-openai==0.2.14
-openai==1.59.6
-gradio==5.9.1
-faiss-cpu==1.9.0
-sentence-transformers==3.3.1
+Set-Content requirements.txt "langchain==0.2.16
+langchain-openai==0.1.25
+langchain-community==0.2.16
+openai==1.51.0
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
 python-dotenv==1.0.1
-pypdf==5.1.0
+pypdf==4.3.1
 numpy==1.26.4
-pydantic==2.10.4
-requests==2.32.3
+pydantic==2.9.2
+requests==2.32.3"
