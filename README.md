@@ -1,3 +1,16 @@
+---
+title: Disaster MAS
+emoji: 🇵🇰
+colorFrom: blue
+colorTo: red
+sdk: gradio
+sdk_version: 4.44.1
+app_file: app.py
+pinned: false
+---
+
+
+
 # 🇵🇰 AI Multi-Agent Disaster Response System — Pakistan
 
 > A hackathon-ready multi-agent AI system for coordinated disaster response using NDMA protocols.
